@@ -17,7 +17,7 @@ def homepage():
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <style>
             body {
-                background: linear-gradient(135deg, #0f172a, #2563eb);
+                background: linear-gradient(135deg, #052e16, #16a34a);
                 font-family: Arial, sans-serif;
                 color: white;
                 display: flex;
