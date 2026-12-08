@@ -1,5 +1,9 @@
 # URL-Shortener - Blue-Green ECS Deployment
 
+![blue-background](./images/blue-background.png)
+
+![green-background](./images/green-background.png)
+
 ## Overview
 
 A containerised URL-shortener deployed on Amazon ECS Fargate using Docker for image builds, Terraform for infrastructure provisioning and GitHub Actions for CI/CD automation.
